@@ -1,0 +1,7 @@
+name=CJS Build Tweaks
+id=cjsBuildTweaks
+description=Changes the Log Wall recipe to use 2 logs instead of 4.
+poster=poster.png
+author=CJ Storrs
+modversion=0.1.0
+versionMin=42.19.0

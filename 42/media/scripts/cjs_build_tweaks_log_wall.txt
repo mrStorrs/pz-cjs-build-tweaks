@@ -1,0 +1,19 @@
+module Base
+{
+    entity LogWall
+    {
+        component CraftRecipe
+        {
+            timedAction = BuildWallNoTool,
+            time = 200,
+            category = Carpentry,
+            xpAward = Woodwork:10,
+            Tooltip = Tooltip_craft_wallLogDesc,
+            inputs
+            {
+                item 2 [Base.Log],
+                item 4 [Base.RippedSheets;Base.RippedSheetsDirty;Base.Twine;Base.Rope;Base.SheetRope] flags[DontReplace],
+            }
+        }
+    }
+}
